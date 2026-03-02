@@ -1,0 +1,293 @@
+
+.buy{
+    color: white;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.jack{
+    color: rgb(252, 234, 234);
+}
+.tab{
+    padding: 6px;
+    border-radius: 10px;
+     width: 130px;
+      justify-content: center;
+      color:rgb(245, 238, 238) ;
+      font-weight: bold;
+      cursor: pointer;
+      background-color:rgb(63, 0, 0) ;
+                    
+}
+.tab:hover{
+    background-color: rgb(228, 214, 214);
+}
+.humna{
+    width: 600px;
+   
+    
+   
+}
+
+.tab:hover{
+    color: black;
+}
+.kali{
+    position: relative;
+    bottom: 300px;
+    font-weight: bold;
+    font-size: 50px;
+    position: relative;
+    right: 400px;
+    color: black;
+    justify-content: center;
+    
+}
+ .kholi{
+    position: relative;
+    bottom: 300px;
+  
+     position: relative;
+    left: -350px;
+    color: black;
+   
+    font-weight: 900;
+    overflow: hidden;
+     justify-content: center;
+ }
+.hoo:hover{
+    border: 5px rgb(78, 56, 46) solid;
+}
+.jaz:hover{
+    border: 9px rgb(254, 169, 183) solid;
+}
+.kam:hover{
+    border: 9px rgb(238, 210, 170) solid;
+}
+.lam:hover{
+   
+    border: 9px rgb(218, 147, 253) solid;
+}
+.sami:hover{
+    border: 9px rgb(247, 233, 105) solid;
+}
+.fan:hover{
+    border: 9px rgb(154, 250, 154) solid; 
+}
+.man:hover{
+    border:9px rgb(88, 195, 248) solid;
+}
+.wom:hover{
+     border: 9px rgb(251, 161, 88) solid;
+}
+.khan:hover{
+    color: #f883a8;
+    cursor: pointer;
+}
+.bhon{
+    cursor: pointer;
+    position: relative;
+   right: 50px;
+   bottom: -5px;
+   
+}
+.ahon{
+    cursor: pointer;
+    position: relative;
+   right: 99px;
+   bottom: -10px;
+   background-color: rgb(251, 82, 169);
+   
+}
+.ahon:hover{
+    background-color: rgb(251, 161, 88);
+}
+.nhon{
+     cursor: pointer;
+    position: relative;
+   right: 99px;
+   bottom: -10px;
+   background-color: rgb(251, 82, 169);
+}
+.nhon:hover{
+    background-color: rgb(99, 167, 240);
+}
+.ohon{
+    position: relative;
+    right: 92px;
+   top: 12px;
+    background-color: rgb(251, 82, 169);
+}
+.ohon:hover{
+    background-color:rgb(154, 250, 154)
+}
+.jhon{
+  position: relative;
+    right: 92px;
+   top: 12px;
+    background-color: rgb(251, 82, 169);  
+}
+.jhon:hover{
+    background-color:rgba(245, 229, 82, 0.959)
+}
+.goli{
+    position: relative;
+    bottom: 500px;
+}
+.holi{
+     position: relative;
+    bottom: 200px;
+}
+.icon{
+    width: 150px;
+    position: relative;
+    top: 350px;
+    left: 550px;
+}
+.koi{
+    border: 9px  rgb(243, 124, 162) solid;
+}
+.rubi{
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-weight: bold;
+}
+.noop{
+    color: rgb(243, 124, 162);
+}
+.joui{
+    background-color: #FE3273;
+}
+.oman{
+    background-color: #fe9fbd;
+}
+.yok{
+    color:rgb(255, 246, 81) ;
+}
+.moon{
+    color: rgb(154, 250, 154) ;
+}
+.soon{
+    color:  rgb(88, 195, 248) ;
+}
+.star{
+    color:  rgb(251, 161, 88);
+}
+.loop:hover{
+    color: rgb(243, 124, 162);
+    cursor: pointer;
+}
+.julia{
+    position: relative;
+    bottom: 350px;
+}
+.yaha{
+    position: relative;
+    bottom: 25px;
+}
+.tala{
+    background-color: transparent;
+    color: #FE3273;
+    border: 1px  #FE3273 solid;
+    position: relative;
+    right: 60px;
+   
+    bottom: -23px;
+    cursor: pointer;
+}
+.tala:hover{
+    background-color: white;
+}
+.kala{
+    position: relative;
+    bottom: 30px;
+    right: 60px;
+    background-color: #FE3273;
+    color: white;
+    font-weight: bold;
+
+
+}
+.kala:hover{
+    background-color: transparent;
+    border: 1px  #FE3273 solid;
+}
+.sala{
+    position: relative;
+    bottom: 3px;
+    right: 40px;
+    background-color: transparent;
+    color: #FE3273;
+    border: 1px  #FE3273 solid;
+    cursor: pointer;
+
+}
+.sala:hover{
+     background-color: white;
+    
+}
+.opta{
+    position: relative;
+    bottom: 350px;
+}
+.topa{
+    
+    background-color: bisque;
+    background-repeat: no-repeat;
+  background-size: cover;
+  size: 500px;
+ 
+
+ 
+
+  
+  
+}
+.zaib{
+    position: relative;
+    top: 90px;
+}
+.jazo{
+    width: 400px;
+    position: relative;
+    left: 150px;
+    border: 5px black solid;
+}
+.hoda{
+    position: relative;
+    left: 50px;
+    cursor: pointer;
+}
+.hoda:hover{
+   background-color: transparent;
+   color: black;
+   border: 1px black solid;
+   
+}
+.lopi{
+    font-weight: bold;
+}
+.yahaya{
+    position: relative;
+    bottom: 350px;
+}
+.naam{
+    background-color: #FE3273;
+    cursor: pointer;
+}
+.naam:hover{
+     background-color: #f883a8;
+}
+.dam:hover{
+    color: #fe9fbd;
+    cursor: pointer;
+}
+.jadu{
+    position: relative;
+    top: 19px;
+}
+.anta:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+   
